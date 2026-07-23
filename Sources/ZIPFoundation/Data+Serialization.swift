@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Data+Serialization.swift
 //  ZIPFoundation
@@ -136,3 +137,5 @@ extension Data {
         return sizeWritten
     }
 }
+
+#endif

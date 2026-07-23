@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  URL+ZIP.swift
 //  ZIPFoundation
@@ -50,3 +51,5 @@ extension URL {
         return sanitizedEntryPathURL.standardized.absoluteString.hasPrefix(parentDirectoryURL.absoluteString)
     }
 }
+
+#endif

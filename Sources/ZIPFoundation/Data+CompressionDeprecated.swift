@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Data+CompressionDeprecated.swift
 //  ZIPFoundation
@@ -29,3 +30,5 @@ public extension Data {
                                    provider: newProvider, consumer: consumer)
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+Deprecated.swift
 //  ZIPFoundation
@@ -24,3 +25,5 @@ public extension Archive {
     }
 #endif
 }
+
+#endif

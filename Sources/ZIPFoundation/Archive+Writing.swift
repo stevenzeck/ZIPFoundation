@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+Writing.swift
 //  ZIPFoundation
@@ -317,3 +318,5 @@ private extension Archive {
         return (archive, url)
     }
 }
+
+#endif

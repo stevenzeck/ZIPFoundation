@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Entry+ZIP64.swift
 //  ZIPFoundation
@@ -160,3 +161,5 @@ extension Entry.ZIP64ExtendedInformation {
         return nil
     }
 }
+
+#endif

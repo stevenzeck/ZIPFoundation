@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Entry+Serialization.swift
 //  ZIPFoundation
@@ -174,3 +175,5 @@ extension Entry.DataDescriptor {
         self.data = Data()
     }
 }
+
+#endif

@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  FileManager+ZIPDeprecated.swift
 //  ZIPFoundation
@@ -30,3 +31,5 @@ public extension FileManager {
                            progress: progress, pathEncoding: pathEncoding)
     }
 }
+
+#endif

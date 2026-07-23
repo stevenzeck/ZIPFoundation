@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Entry.swift
 //  ZIPFoundation
@@ -331,3 +332,5 @@ extension Entry.CentralDirectoryStructure {
         return UInt64(relativeOffsetOfLocalHeader)
     }
 }
+
+#endif

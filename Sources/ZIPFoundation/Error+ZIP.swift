@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Error+ZIP.swift
 //  ZIPFoundation
@@ -41,3 +42,5 @@ extension CocoaError {
 #endif
 #endif
 }
+
+#endif

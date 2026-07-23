@@ -1,33 +1,33 @@
-// swift-tools-version:5.0
+// swift-tools-version:5.9
 import PackageDescription
 
 #if canImport(Compression)
 let targets: [Target] = [
-    .target(name: "ZIPFoundation"),
-    .testTarget(name: "ZIPFoundationTests", dependencies: ["ZIPFoundation"])
+    .target(name: "ReadiumZIPFoundation",
+            path: "Sources/ZIPFoundation",
+            resources: [
+                .copy("Resources/PrivacyInfo.xcprivacy")
+            ],
+            swiftSettings: [
+                .define("ZIPFOUNDATION_CUSTOM_DATA_SOURCE")
+            ]),
+    .testTarget(name: "ReadiumZIPFoundationTests", dependencies: ["ReadiumZIPFoundation"])
 ]
 #else
 let targets: [Target] = [
-    .systemLibrary(
-        name: "CZLib",
-        pkgConfig: "zlib",
-        providers: [.brew(["zlib"]), .apt(["zlib"])]),
-    .target(
-        name: "ZIPFoundation",
-        dependencies: ["CZLib"],
-        cSettings: [.define("_GNU_SOURCE", to: "1")],
-        linkerSettings: [.linkedLibrary("z")]),
-    .testTarget(name: "ZIPFoundationTests", dependencies: ["ZIPFoundation"])
+    .systemLibrary(name: "CZLib", pkgConfig: "zlib", providers: [.brew(["zlib"]), .apt(["zlib"])]),
+    .target(name: "ReadiumZIPFoundation", dependencies: ["CZLib"], path: "Sources/ZIPFoundation", cSettings: [.define("_GNU_SOURCE", to: "1")], swiftSettings: [.define("ZIPFOUNDATION_CUSTOM_DATA_SOURCE")]),
+    .testTarget(name: "ReadiumZIPFoundationTests", dependencies: ["ReadiumZIPFoundation"])
 ]
 #endif
 
 let package = Package(
-    name: "ZIPFoundation",
+    name: "ReadiumZIPFoundation",
     platforms: [
-        .macOS(.v10_11), .iOS(.v9), .tvOS(.v9), .watchOS(.v2)
+        .macOS(.v11), .iOS(.v13), .tvOS(.v12), .watchOS(.v4), .visionOS(.v1)
     ],
     products: [
-        .library(name: "ZIPFoundation", targets: ["ZIPFoundation"])
+        .library(name: "ReadiumZIPFoundation", targets: ["ReadiumZIPFoundation"])
     ],
     targets: targets,
     swiftLanguageVersions: [.v4, .v4_2, .v5]

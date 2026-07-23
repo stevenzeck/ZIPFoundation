@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+MemoryFile.swift
 //  ZIPFoundation
@@ -176,4 +177,6 @@ private func seekStub(_ cookie: UnsafeMutableRawPointer?,
     }
 }
 #endif
+#endif
+
 #endif

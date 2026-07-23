@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Data+Compression.swift
 //  ZIPFoundation
@@ -364,4 +365,6 @@ extension Data {
     }
     #endif
 }
+#endif
+
 #endif

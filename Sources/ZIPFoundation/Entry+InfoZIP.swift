@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Entry+InfoZIP.swift
 //  ZIPFoundation
@@ -60,3 +61,5 @@ extension Entry.InfoZIPUnicodePath {
         return nil
     }
 }
+
+#endif

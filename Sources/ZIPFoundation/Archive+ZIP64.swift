@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+ZIP64.swift
 //  ZIPFoundation
@@ -148,3 +149,5 @@ var maxOffsetOfLocalFileHeader: UInt32 { maxUInt32 }
 var maxOffsetOfCentralDirectory: UInt32 { maxUInt32 }
 var maxSizeOfCentralDirectory: UInt32 { maxUInt32 }
 var maxTotalNumberOfEntries: UInt16 { maxUInt16 }
+
+#endif

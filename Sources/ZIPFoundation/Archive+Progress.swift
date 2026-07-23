@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+Progress.swift
 //  ZIPFoundation
@@ -64,3 +65,5 @@ extension Archive {
         return Progress(totalUnitCount: self.totalUnitCountForAddingItem(at: url))
     }
 }
+
+#endif

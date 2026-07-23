@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+Helpers.swift
 //  ZIPFoundation
@@ -298,3 +299,5 @@ extension Archive {
         return zip64EOCD
     }
 }
+
+#endif

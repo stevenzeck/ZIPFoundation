@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+Reading.swift
 //  ZIPFoundation
@@ -120,3 +121,5 @@ extension Archive {
         return checksum
     }
 }
+
+#endif

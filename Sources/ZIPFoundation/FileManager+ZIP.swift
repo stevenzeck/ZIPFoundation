@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  FileManager+ZIP.swift
 //  ZIPFoundation
@@ -393,3 +394,5 @@ extension FileManager {
     }
 #endif
 }
+
+#endif

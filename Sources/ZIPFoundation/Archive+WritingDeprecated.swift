@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+WritingDeprecated.swift
 //  ZIPFoundation
@@ -48,3 +49,5 @@ public extension Archive {
         try self.remove(entry, bufferSize: Int(bufferSize), progress: progress)
     }
 }
+
+#endif

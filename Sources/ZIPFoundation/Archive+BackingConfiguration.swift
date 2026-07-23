@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+BackingConfiguration.swift
 //  ZIPFoundation
@@ -126,3 +127,5 @@ extension Archive {
     }
     #endif
 }
+
+#endif

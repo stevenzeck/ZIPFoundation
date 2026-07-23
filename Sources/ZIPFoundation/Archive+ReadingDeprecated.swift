@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive+ReadingDeprecated.swift
 //  ZIPFoundation
@@ -41,3 +42,5 @@ public extension Archive {
                                 symlinksValidWithin: symlinksValidWithin, progress: progress)
     }
 }
+
+#endif

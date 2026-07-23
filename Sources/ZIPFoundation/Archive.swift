@@ -1,3 +1,4 @@
+#if !ZIPFOUNDATION_CUSTOM_DATA_SOURCE
 //
 //  Archive.swift
 //  ZIPFoundation
@@ -376,3 +377,5 @@ extension Archive.EndOfCentralDirectoryRecord {
         self.zipFileCommentData = record.zipFileCommentData
     }
 }
+
+#endif
